@@ -1,4 +1,4 @@
-# Snapstrip
+# Snapstrip Ideas
 
 Photobooth strip maker di browser. React 19 + Vite. **Tanpa server** — foto tidak pernah meninggalkan perangkat.
 
